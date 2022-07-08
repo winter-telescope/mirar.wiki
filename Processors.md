@@ -1,6 +1,6 @@
 List of processors and usage details
 * ImageLoader:
- * Loads
+ ** Loads
 * ImageSelector
 * Swarp
 * Sextractor
