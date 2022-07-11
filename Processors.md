@@ -1,8 +1,7 @@
-
+# List of processors and usage details
 ***
-List of processors and usage details
 * ImageLoader:
-* * Loads
+  * Loads
 * ImageSelector
 * Swarp
 * Sextractor
@@ -12,4 +11,6 @@ List of processors and usage details
 * DetectCandidates
 * EdgeCandidatesMask
 * FilterCandidates
-* AvroPacketMaker
+* [Avro Packet Maker](https://github.com/winter-telescope/winterdrp/wiki/Avro-Packet-Maker)
+   * Generates Avro formatted packets for each candidate in candidates data table
+   * Sends packets to topic at specified address 
