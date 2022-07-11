@@ -1,4 +1,4 @@
-**Overview**
+**Overview**  
 This processor works with a table (dataframe) of candidates to generate an Avro alert packet for each candidate. 
 
 ***
