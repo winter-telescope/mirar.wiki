@@ -1,4 +1,4 @@
-# List of processors and usage details
+List of processors and usage details
 ***
 * ImageLoader:
   * Loads
