@@ -1,5 +1,5 @@
-`{"name": "fid", "type": "int", "doc": "Filter ID (1=g; 2=R; 3=i)"},
-{"name": "pid", "type": "long", "doc": "Processing ID for science image to facilitate archive retrieval"},
+`{"name": "fid", "type": "int", "doc": "Filter ID (1=g; 2=R; 3=i)"},  
+{"name": "pid", "type": "long", "doc": "Processing ID for science image to facilitate archive retrieval"},  
 {"name": "diffmaglim", "type": ["float", "null"], "default": null, "doc": "Expected 5-sigma mag limit in difference image based on global noise estimate [mag]"},
 {"name": "pdiffimfilename", "type": ["string", "null"], "default": null, "doc": "filename of positive (sci minus ref) difference image"},
 {"name": "programpi", "type": ["string", "null"], "default": null, "doc": "Principal investigator attached to program ID"},
